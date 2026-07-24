@@ -1,15 +1,4 @@
----
-title: "Minar - Suite de Minería de Criptomonedas con XMRig"
-description: "Herramientas y scripts para minería de criptomonedas (CPU) usando XMRig en Linux"
-author: "@antonio_taboada"
-date: "2026-01-24"
-version: "2.0"
-license: "GPL-3.0"
-repository: "https://github.com/hackingyseguridad/minar"
-keywords: ["xmrig", "mining", "monero", "cryptocurrency", "linux", "cpu-mining", "minería"]
----
-
-# 🪙 Minar - Suite de Minería de Criptomonedas con XMRig
+### Minar - suite de minería de criptomonedas con XMRig
 
 ![GitHub License](https://img.shields.io/badge/license-GPL--3.0-blue)
 ![Repository](https://img.shields.io/badge/repo-hackingyseguridad/minar-green)
@@ -20,7 +9,7 @@ Suite completa de instalación, configuración y monitoreo para minería de crip
 
 ---
 
-## 📋 Contenido del Repositorio
+### Contenido
 
 | Fichero | Tipo | Descripción | Propósito |
 |---------|------|-------------|-----------|
@@ -39,7 +28,7 @@ Suite completa de instalación, configuración y monitoreo para minería de crip
 
 ---
 
-## 🔐 Requisitos Previos: Cartera de Criptomonedas
+### Requisitos Previos: Cartera de Criptomonedas
 
 Antes de comenzar a minar, **necesitas una dirección de cartera (wallet)** donde recibir las recompensas.
 
@@ -65,7 +54,7 @@ Antes de comenzar a minar, **necesitas una dirección de cartera (wallet)** dond
 
 ---
 
-## 🎯 ¿Qué es la Minería de Criptomonedas?
+### Minería de criptomonedas
 
 ### Definición Técnica
 
@@ -129,7 +118,7 @@ La minería de criptomonedas es el proceso computacional de validar transaccione
 
 ---
 
-## 📥 Instalación Paso a Paso
+### Instalación Paso a Paso
 
 ### 1. Instalación en Linux x64 (64-bit) - Recomendado
 
@@ -213,7 +202,7 @@ free -h
 
 ---
 
-## ⚙️ Configuración Detallada
+### Configuración Detallada
 
 ### Estructura General de config.json
 
@@ -596,7 +585,7 @@ done
 
 ---
 
-## 💰 Estimación de Rentabilidad
+### Estimación de Rentabilidad
 
 ### Tabla de Ganancias Diarias (Ejemplo Abril 2026)
 
@@ -642,7 +631,7 @@ ROI en meses: $1400 / $34.10 = 41 meses
 
 ---
 
-## 🖥️ Comparativa Hardware para Minería
+### Comparativa Hardware para Minería
 
 ### Tabla: CPU vs GPU vs ASIC
 
@@ -668,7 +657,7 @@ ROI en meses: $1400 / $34.10 = 41 meses
 
 ---
 
-## 🌡️ Optimización Avanzada
+### Optimización Avanzada
 
 ### Huge Pages (Linux, requiere root)
 
@@ -723,7 +712,7 @@ sudo systemctl enable powermanagementd
 
 ---
 
-## 📈 Algoritmos Soportados por XMRig
+### Algoritmos Soportados por XMRig
 
 ### RandomX (Monero - Recomendado)
 
@@ -745,9 +734,9 @@ sudo systemctl enable powermanagementd
 
 | Variante | Moneda | Status | Razón |
 |----------|--------|--------|-------|
-| cn/0 | Monero Legacy | ❌ Obsoleto | Reemplazado por RandomX |
-| cn/1 | Bitcoin Gold | ⚠️ Legacy | Minería no rentable |
-| cn/r | Monero (antiguo) | ❌ Obsoleto | Última versión pre-RandomX |
+| cn/0 | Monero Legacy |  Obsoleto | Reemplazado por RandomX |
+| cn/1 | Bitcoin Gold |  Legacy | Minería no rentable |
+| cn/r | Monero (antiguo) |  Obsoleto | Última versión pre-RandomX |
 
 ### GhostRider (Raptoreum - RTM)
 
@@ -758,7 +747,7 @@ sudo systemctl enable powermanagementd
 
 ---
 
-## 📁 Gestión de Ficheros de Configuración
+### Gestión de Ficheros de Configuración
 
 ### Cambiar de Pool
 
@@ -791,7 +780,7 @@ sha256sum -c SHA256SUMS
 
 ---
 
-## 🔐 Seguridad y Mejores Prácticas
+### Seguridad y Mejores Prácticas
 
 ### Proteger Dirección de Minería
 
@@ -862,7 +851,7 @@ Minería legítima con XMRig es **COMPLETAMENTE LEGAL** si:
 
 ---
 
-## 🌐 Monitoreo de Rentabilidad en Tiempo Real
+### Monitoreo de Rentabilidad en Tiempo Real
 
 ### Sitios de Referencia Actualizados
 
@@ -885,7 +874,7 @@ Rentabilidad Neta (USD/mes) =
 
 ---
 
-## 📚 Referencias Técnicas
+### Referencias Técnicas
 
 ### Documentación Oficial XMRig
 
@@ -914,7 +903,7 @@ Rentabilidad Neta (USD/mes) =
 
 ---
 
-## 🎯 Roadmap y Próximas Mejoras
+### Roadmap y Próximas Mejoras
 
 - [ ] Soporte GPU (OpenCL/CUDA) en próxima versión
 - [ ] Dashboard web integrado mejorado
@@ -925,95 +914,10 @@ Rentabilidad Neta (USD/mes) =
 
 ---
 
-## 📝 Historial de Versiones
 
-### v2.0 (2026-01-24) - Actualización Mayor
-- ✅ Documentación ampliada y profesional
-- ✅ Tablas comparativas de hardware
-- ✅ Fases detalladas de minería
-- ✅ Configuraciones precargadas para múltiples pools
-- ✅ Guías de optimización avanzada
-- ✅ Calculadora de rentabilidad integrada
-- ✅ Disclaimers y prácticas responsables
+#
+http://www.hackingyseguridad.com/
+#
 
-### v1.0 (Original)
-- Instalación básica de XMRig
-- Scripts simples de minería
-- Configuración minimalista
-- Licencia GPL-3.0
 
----
 
-## 👤 Autor
-
-**Antonio Taboada**
-- Twitter/X: [@antonio_taboada](https://twitter.com/antonio_taboada)
-- GitHub: [@hackingyseguridad](https://github.com/hackingyseguridad)
-- Web: [hackingyseguridad.com](https://www.hackingyseguridad.com)
-- Email: contacto @ hackingyseguridad.com
-
----
-
-## 📞 Soporte y Comunidad
-
-| Canal | Enlace | Descripción |
-|-------|--------|-------------|
-| 🌐 Blog | [hackingyseguridad.com](https://www.hackingyseguridad.com) | Artículos sobre minería y seguridad |
-| 🐙 GitHub | [@hackingyseguridad](https://github.com/hackingyseguridad) | 76+ repositorios de herramientas |
-| 🐦 Twitter | [@antonio_taboada](https://twitter.com/antonio_taboada) | Tips y actualizaciones |
-| 💬 Issues | [GitHub Issues](https://github.com/hackingyseguridad/minar/issues) | Reportar bugs |
-| 💼 LinkedIn | [antonio-taboada](https://linkedin.com/in/antonio-taboada) | Perfil profesional |
-
----
-
-## 📜 Licencia
-
-```
-Minar - Suite de Minería con XMRig
-Copyright (c) 2026 Antonio Taboada (@antonio_taboada)
-
-Este programa es software libre: puedes redistribuirlo y/o modificarlo
-bajo los términos de la Licencia Pública General de GNU versión 3 (GPLv3)
-publicada por la Free Software Foundation.
-
-Este programa se distribuye con la esperanza de que sea útil, pero
-SIN GARANTÍA DE NINGÚN TIPO; ni siquiera la garantía implícita de
-COMERCIABILIDAD o IDONEIDAD PARA UN PROPÓSITO PARTICULAR.
-
-Consulta la Licencia Pública General de GNU para más detalles:
-http://www.gnu.org/licenses/gpl-3.0.html
-```
-
-**Licencia**: GNU General Public License v3.0  
-**Componente XMRig**: AGPL-3.0 (reconocerás en binario compilado)
-
----
-
-## 🚀 Quick Start (Inicio Rápido)
-
-```bash
-# 1. Clonar repositorio
-git clone https://github.com/hackingyseguridad/minar.git
-cd minar
-
-# 2. Instalar XMRig
-chmod +x instalar.sh
-./instalar.sh
-
-# 3. Editar dirección de minería
-vim config.json
-# Cambiar: "user": "BTC:TU_DIRECCION_AQUI.rig1"
-
-# 4. Iniciar minería
-./xmrig
-
-# 5. Monitorear ganancias
-# Visita: https://unmineable.com/coins/BTC/address/TU_DIRECCION
-```
-
----
-
-```
-Repositorio: https://github.com/hackingyseguridad/minar
-© 2026 hackingyseguridad.com | Licencia GPL-3.0 + AGPL-3.0 (XMRig)
-```
